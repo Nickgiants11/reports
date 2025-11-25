@@ -1,0 +1,124 @@
+{
+  "clients": [
+    {
+      "name": "Buzzlead",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "37|BrH92oYdxw52ybFBXbo9J8q9DNvm4pprhVrMIAb810c0f8fa",
+      "workspace_id": null
+    },
+    {
+      "name": "Product EVO",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "2I|Cz7ZL0MwRjam6IbJ4d1EycX7mgOGWxO4KhpbK2Suaf74b209",
+      "workspace_id": null
+    },
+    {
+      "name": "Macmoor",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "97|RbRNP6aHmGAG5wuDFSTfEwfn15gBOA8XR0GReeZJ785e606a",
+      "workspace_id": null
+    },
+    {
+      "name": "Pinata",
+      "endpoint": "https://personal.buzzlead.io",
+      "api_key": null,
+      "personal_api_key": "6lJMijGK8vZNPA57mh4kK6MjXJyuJkBdbN0FkQCQuq2949bbae",
+      "workspace_id": null
+    },
+    {
+      "name": "Incentive Solutions Corp",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "91|09NSu10rUc2IpiiAkb26IqLaT1LwdDka57hw79qq95c309e6",
+      "workspace_id": null
+    },
+    {
+      "name": "Forever Fierce",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "7|dXhHCeC4QrF8Y50sUxtxPrshMYTvX5UYdVaJimNVce832dac",
+      "personal_api_key": "7|dXhHCeC4QrF8Y50sUxtxPrshMYTvX5UYdVaJimNVce832dac",
+      "workspace_id": null
+    },
+    {
+      "name": "Bridge Fractional",
+      "endpoint": "https://personal.buzzlead.io",
+      "api_key": null,
+      "personal_api_key": "4|fkkFUWEqcLNfjzfmGkQc96sgOUjFoeHTFpHAuSqZ3839482f",
+      "workspace_id": null
+    },
+    {
+      "name": "Interdependence",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "34|Zfobgva7mDV8v5URz8wSOK5bDY43LzRK7fXbZjY58d861c67",
+      "workspace_id": null
+    },
+    {
+      "name": "High Profile Promotions",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "69|dsNUK48QoB7hSIf6AgH6jEoY0N3tkoEQfAMEM6ifd255b084",
+      "workspace_id": null
+    },
+    {
+      "name": "Reputation Management",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "68|H8ZyZPMh87cwjH3ZWWilDmXlfIE8jyueyc0zlwQdb207600e",
+      "workspace_id": null
+    },
+    {
+      "name": "Hire Your Best Boss",
+      "endpoint": "https://personal.buzzlead.io",
+      "api_key": null,
+      "personal_api_key": "14|6Gc0HqS6EIVofnZArsEU1gHszBfVAH780YNLoiJN6661f084",
+      "workspace_id": null
+    },
+    {
+      "name": "Bongoze",
+      "endpoint": null,
+      "api_key": null,
+      "workspace_id": null
+    },
+    {
+      "name": "SaaS Gurus",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "108|WB294JuXBNiMz5ua6p7BnVtASBT996eLxlMib4uGa4adfc7f",
+      "workspace_id": null
+    },
+    {
+      "name": "ProQ Systems",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "112|5YbqZbrguKzlUCAp3Y6o7yUXn1zFWDlQJXH0gLyPe0e89c98",
+      "workspace_id": null
+    },
+    {
+      "name": "DiamondLinks",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "129|iJ9ycxlaspV2u19cnfZ6vJUNuzh4o7EAD8ycL78U95bcfc79",
+      "workspace_id": null
+    },
+    {
+      "name": "MillTex",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "132|RTZ0r4TK0iiXAiVlMVBXmP49wZqAEzZpZoBBU7hsbb29db91",
+      "workspace_id": null
+    },
+    {
+      "name": "Rabbit Product Design",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "144|lZiczcjOG1cCsbAqEOJV6hJyRiYocTtHBfbCcokTda0a2042",
+      "workspace_id": null
+    },
+    {
+      "name": "Tactical Accounting",
+      "endpoint": "https://send.buzzlead.io",
+      "api_key": "145|f0o989pOJj3p3Vi6QkmcjpbR0R2qa4uEks07hsfZ22f27e63",
+      "personal_api_key": "28|Dox2qAtg89LjZX7udlXy0N2P0cKwu5VEXerpMRf5ba821c62",
+      "workspace_id": null
+    },
+    {
+      "name": "LaunchPad Lab",
+      "endpoint": "https://personal.buzzlead.io",
+      "api_key": "150|nfaF53XRq8zrdoEOh3ZX7Mgf7LWjH7AUunc7h9QF52d2d5aa",
+      "personal_api_key": "46|d4JWX48AAbnkOhnZmkMpiqJMkbXHWkyHozfB1Ovr51e6dcbe",
+      "workspace_id": null
+    }
+  ]
+}
